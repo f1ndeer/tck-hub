@@ -1,0 +1,59 @@
+# Зависимости
+node_modules/
+.pnp
+.pnp.js
+
+# Сборка
+dist/
+dist-ssr/
+build/
+*.local
+
+# Vercel
+.vercel/
+.vercelignore
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Кэш
+.eslintcache
+.cache/
+.parcel-cache/
+
+# Окружение
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Временные
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Файлы которые не нужно коммитить
+*.pem
+.vercel
